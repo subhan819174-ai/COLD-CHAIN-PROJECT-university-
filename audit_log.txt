@@ -1,0 +1,7 @@
+T0001|gulkhan|LOGIN-FAIL|account locked
+T0002|Zargoon#5|LOGIN-FAIL|wrong username or password
+T0003|gulkhan|LOGIN-FAIL|account locked
+T0004|sj|LOGIN-FAIL|wrong username or password
+T0005|Qta@2026|LOGIN-FAIL|wrong username or password
+T0006|admin|LOGIN|success
+T0007|admin|REPORT|report_2610.txt

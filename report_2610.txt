@@ -1,0 +1,32 @@
+MONTHLY REPORT 2610
+(no allocation made in this run)
+PART 1: vials (doses)
+BCG                  usable 15 (300)  reserved 1 (20)  quarantined 0 (0)
+OPV                  usable 35 (700)  reserved 3 (60)  quarantined 0 (0)
+Pentavalent          usable 95 (950)  reserved 9 (90)  quarantined 22 (220)
+Measles              usable 0 (0)  reserved 0 (0)  quarantined 70 (700)
+Tetanus Toxoid (TT)  usable 18 (180)  reserved 1 (10)  quarantined 0 (0)
+PART 2: fridges
+Fridge 1: OK
+Fridge 2: WARNING
+Fridge 3: COMPROMISED
+Fridge 4: OK
+Fridge 5: COMPROMISED
+Fridge 6: OK
+PART 3: fill rate
+Ziarat    0.00%
+Kuchlak   0.00%
+Mastung   0.00%
+Pishin    0.00%
+Chaman    0.00%
+PART 4: total km driven 0
+PART 5: batches by doses
+KHI-V02-2708-F1-U  700
+ISB-V04-2706-F3-W  500
+QTA-V03-2702-F2-Q  400
+LHR-V03-2701-F4-R  300
+QTA-V01-2709-F2-V  300
+KHI-V03-2611-F1-O  250
+PSH-V03-2704-F3-T  220
+QTA-V04-2703-F5-V  200
+LHR-V05-2705-F6-Z  180

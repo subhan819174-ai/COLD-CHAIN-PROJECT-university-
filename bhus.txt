@@ -1,0 +1,5 @@
+1 Pishin 42000 10
+2 Kuchlak 18000 25
+3 Mastung 35000 14
+4 Ziarat 9000 30
+5 Chaman 51000 5
